@@ -1,0 +1,1 @@
+{"root":["./src/main.ts","./src/supabase.ts","./src/vite-env.d.ts","./src/app.vue","./src/components/auth.vue","./src/components/heroprompt.vue","./src/components/landingpage.vue","./src/components/legalterms.vue","./src/components/loadingstate.vue","./src/components/previewframe.vue","./src/components/pricingmodal.vue"],"version":"5.6.3"}
